@@ -2,7 +2,7 @@
 
 Fill this in before Friday. Keep each answer short but in your own words.
 
-**Name:** _______________
+**Name:** Nhlanhla
 **Date submitted:** _______________
 
 ---
